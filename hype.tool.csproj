@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>hype.tool</AssemblyName>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace>Hype.Tool</RootNamespace>
+    <!-- Keep local folder names, and so the Windows username, out of the built files. -->
+    <PathMap>$(MSBuildProjectDirectory)=/hype.tool</PathMap>
+  </PropertyGroup>
+
+  <!-- Native helper for the globe icon; rebuilt only when its source changes. -->
+  <PropertyGroup>
+    <GlobeDir>$(MSBuildProjectDirectory)\obj\native</GlobeDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(GlobeDir)\globe.dll" LogicalName="globe.dll" />
+  </ItemGroup>
+  <Target Name="BuildGlobe" BeforeTargets="PrepareResources;BeforeBuild" Inputs="native\globe.cpp;native\build.cmd" Outputs="$(GlobeDir)\globe.dll">
+    <Exec Command="&quot;$(MSBuildProjectDirectory)\native\build.cmd&quot; &quot;$(GlobeDir)&quot;" />
+  </Target>
+</Project>

@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+publish/
+*.user
+.vs/
+.vscode/
+
+# Personal settings, in case they are ever copied here
+settings.json
+settings.json.*
