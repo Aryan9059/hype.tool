@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Segoe UI Variable Text, Segoe UI, system-ui, sans-serif" role="img" aria-label="The hype.tool panel with its parts labelled">
+<rect x="0" y="0" width="880" height="420" rx="12" fill="#121212"/>
+<rect x="212" y="36" width="456" height="348" rx="8" fill="#202020" stroke="#454545" stroke-width="1"/>
+<text x="230" y="69" font-size="18" font-weight="600" fill="#fff">hype.<tspan fill="#E5383B">tool</tspan></text>
+<text x="616" y="68" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >↓ 1.2 MB/s   ↑ 84 KB/s</text>
+<rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(0 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(45 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(90 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(135 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(180 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(225 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(270 640 64)"/><rect x="638.4" y="55" width="3.2" height="4" rx="1" fill="#E5383B" transform="rotate(315 640 64)"/><circle cx="640" cy="64" r="5" fill="none" stroke="#E5383B" stroke-width="2.4"/>
+<rect x="228" y="90" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="242" y="121" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Settings Proxy</text>
+<rect x="384" y="106" width="40" height="20" rx="10" fill="#E5383B"/><circle cx="414" cy="116" r="6" fill="#fff"/>
+<rect x="442" y="90" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="456" y="121" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >EV Proxy</text>
+<rect x="598" y="106" width="40" height="20" rx="10" fill="#E5383B"/><circle cx="628" cy="116" r="6" fill="#fff"/>
+<rect x="228" y="146" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="242" y="177" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Claude Proxy</text>
+<rect x="384" y="162" width="40" height="20" rx="10" fill="#E5383B"/><circle cx="414" cy="172" r="6" fill="#fff"/>
+<rect x="442" y="146" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="456" y="177" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Git Proxy</text>
+<rect x="598.5" y="162.5" width="39" height="19" rx="9.5" fill="none" stroke="#CFCFCF" stroke-width="1"/><circle cx="608" cy="172" r="6" fill="#CFCFCF"/>
+<rect x="228" y="202" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="242" y="233" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Low Refresh Rate</text>
+<rect x="384.5" y="218.5" width="39" height="19" rx="9.5" fill="none" stroke="#CFCFCF" stroke-width="1"/><circle cx="394" cy="228" r="6" fill="#CFCFCF"/>
+<rect x="442" y="202" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="456" y="233" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Color Picker</text>
+<rect x="578" y="214" width="62" height="28" rx="4" fill="#E5383B"/><text x="609.0" y="233.0" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="middle" >Pick</text>
+<rect x="228" y="258" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="242" y="289" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Lock Keyboard</text>
+<rect x="384.5" y="274.5" width="39" height="19" rx="9.5" fill="none" stroke="#CFCFCF" stroke-width="1"/><circle cx="394" cy="284" r="6" fill="#CFCFCF"/>
+<rect x="442" y="258" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="456" y="289" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Recycle Bin</text>
+<rect x="578" y="270" width="62" height="28" rx="4" fill="#E5383B"/><text x="609.0" y="289.0" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="middle" >Open</text>
+<rect x="228" y="314" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="242" y="345" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Globe Icon</text>
+<rect x="384" y="330" width="40" height="20" rx="10" fill="#E5383B"/><circle cx="414" cy="340" r="6" fill="#fff"/>
+<rect x="442" y="314" width="210" height="52" rx="6" fill="#2B2B2B" stroke="#1D1D1D" stroke-width="1"/>
+<text x="456" y="345" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="start" >Open Folder</text>
+<rect x="578" y="326" width="62" height="28" rx="4" fill="#E5383B"/><text x="609.0" y="345.0" font-size="13" fill="#FFFFFF" font-weight="400" text-anchor="middle" >Open</text>
+<path d="M196 61L228 48" stroke="#E5383B" stroke-width="1.2" fill="none"/>
+<circle cx="228" cy="48" r="9" fill="#E5383B" stroke="#fff"/>
+<text x="228" y="52" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >1</text>
+<text x="188" y="66" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="end" >Header</text>
+<text x="188" y="85" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >Click the tray icon</text>
+<text x="188" y="102" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >to open the panel</text>
+<path d="M196 163L226 116" stroke="#E5383B" stroke-width="1.2" fill="none"/>
+<circle cx="226" cy="116" r="9" fill="#E5383B" stroke="#fff"/>
+<text x="226" y="120" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >2</text>
+<text x="188" y="168" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="end" >Proxy switches</text>
+<text x="188" y="187" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >Windows, env vars,</text>
+<text x="188" y="204" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >Claude Code, Git</text>
+<path d="M196 285L226 228" stroke="#E5383B" stroke-width="1.2" fill="none"/>
+<circle cx="226" cy="228" r="9" fill="#E5383B" stroke="#fff"/>
+<text x="226" y="232" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >3</text>
+<text x="188" y="290" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="end" >Quick toggles</text>
+<text x="188" y="309" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >Refresh rate, keyboard</text>
+<text x="188" y="326" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="end" >lock, globe icon</text>
+<path d="M692 37L550 42" stroke="#E5383B" stroke-width="1.2" fill="none"/>
+<circle cx="550" cy="42" r="9" fill="#E5383B" stroke="#fff"/>
+<text x="550" y="46" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >4</text>
+<text x="700" y="42" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="start" >Live traffic</text>
+<text x="700" y="61" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="start" >Download and upload</text>
+<text x="700" y="78" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="start" >speed, every second</text>
+<path d="M692 135L652 78" stroke="#E5383B" stroke-width="1.2" fill="none"/>
+<circle cx="652" cy="78" r="9" fill="#E5383B" stroke="#fff"/>
+<text x="652" y="82" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >5</text>
+<text x="700" y="140" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="start" >Settings</text>
+<text x="700" y="159" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="start" >Proxy, items, folder,</text>
+<text x="700" y="176" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="start" >refresh rate, shortcut</text>
+<path d="M692 265L656 220" stroke="#E5383B" stroke-width="1.2" fill="none"/>
+<circle cx="656" cy="220" r="9" fill="#E5383B" stroke="#fff"/>
+<text x="656" y="224" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >6</text>
+<text x="700" y="270" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="start" >Action buttons</text>
+<text x="700" y="289" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="start" >Color picker, Recycle</text>
+<text x="700" y="306" font-size="12" fill="#B0B0B0" font-weight="400" text-anchor="start" >Bin, your own folder</text>
+</svg>

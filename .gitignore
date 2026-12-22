@@ -1,11 +1,45 @@
-# Build output
+# Build output (obj/ also holds the compiled native globe.dll)
 bin/
 obj/
 publish/
-*.user
+artifacts/
+
+# Native build leftovers, if native/build.cmd is run by hand
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll
+*.exe
+
+# IDE and editor files
 .vs/
 .vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
 
-# Personal settings, in case they are ever copied here
+# Logs, dumps and temporary files
+*.log
+*.binlog
+*.dmp
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Personal settings and secrets, in case they are ever copied here.
+# The app's own settings.json holds proxy details.
 settings.json
 settings.json.*
+.claude/settings.local.json
+.env
+.env.*
+*.pfx
+*.snk
