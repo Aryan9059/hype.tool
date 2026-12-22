@@ -58,14 +58,14 @@ The exe is written to `bin\Release\net8.0-windows\hype.tool.exe`. The machine ru
 ### Publish a single file
 
 ```powershell
-# Self-contained: no runtime needed, around 70 MB
-dotnet publish -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true
+# Self-contained: one exe, no runtime needed, around 70 MB
+dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish
 
 # Smaller: needs the .NET 8 Desktop Runtime
-dotnet publish -c Release -r win-x64 --self-contained false /p:PublishSingleFile=true
+dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=none -o publish-small
 ```
 
-The output is in `bin\Release\net8.0-windows\win-x64\publish`. Avoid `PublishTrimmed`, which can break WPF apps.
+The exe is in `publish\` (or `publish-small\`). Avoid `PublishTrimmed`, which can break WPF apps.
 
 ## How to use it
 
